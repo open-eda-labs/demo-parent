@@ -40,7 +40,7 @@
     <!-- Transitivas medidas (via json-path e okhttp): o Boot as gerencia em outra versão; aqui voltam à da medição. -->
     <json-smart.version>2.5.0</json-smart.version>
     <kotlin.version>1.4.10</kotlin.version>
-    <!-- pagamentos.md: o BOM do lab fixa o driver do PostgreSQL; igual ao do Boot 2.7.18. -->
+    <!-- deviation: valor padrão repetido (igual ao do Boot 2.7.18), pagamentos.md: o BOM do lab fixa o driver do PostgreSQL. -->
     <postgresql.version>42.3.8</postgresql.version>
   </properties>
 
